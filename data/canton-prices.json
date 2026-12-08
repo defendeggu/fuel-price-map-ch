@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-07T05:19:56Z",
+  "updated": "2026-12-08T09:05:34Z",
   "national": {
-    "diesel": 2.206,
-    "benzin": 1.801
+    "diesel": 2.202,
+    "benzin": 1.798
   },
   "source": "benzin.tcs.ch (Cloud Function, getrimmter Mittelwert der Stationspreise pro Kanton)",
   "method": "trim10",
   "cantons": {
     "ZH": {
-      "diesel": 2.227,
-      "benzin": 1.827,
+      "diesel": 2.225,
+      "benzin": 1.825,
       "n_diesel": 454,
       "n_benzin": 452,
       "min_diesel": 2,
       "max_diesel": 2.61,
-      "min_benzin": 1.67,
+      "min_benzin": 1.63,
       "max_benzin": 2.5
     },
     "BE": {
-      "diesel": 2.19,
-      "benzin": 1.789,
-      "n_diesel": 531,
-      "n_benzin": 535,
+      "diesel": 2.186,
+      "benzin": 1.786,
+      "n_diesel": 530,
+      "n_benzin": 534,
       "min_diesel": 1.64,
       "max_diesel": 2.5,
       "min_benzin": 1.6,
       "max_benzin": 2.14
     },
     "LU": {
-      "diesel": 2.221,
-      "benzin": 1.82,
-      "n_diesel": 205,
+      "diesel": 2.218,
+      "benzin": 1.817,
+      "n_diesel": 204,
       "n_benzin": 201,
       "min_diesel": 1.73,
-      "max_diesel": 3,
+      "max_diesel": 2.51,
       "min_benzin": 1.65,
       "max_benzin": 2.3
     },
     "UR": {
-      "diesel": 2.269,
+      "diesel": 2.275,
       "benzin": 1.873,
       "n_diesel": 21,
       "n_benzin": 20,
@@ -48,18 +48,18 @@
       "max_benzin": 2.33
     },
     "SZ": {
-      "diesel": 2.206,
-      "benzin": 1.812,
-      "n_diesel": 78,
+      "diesel": 2.202,
+      "benzin": 1.809,
+      "n_diesel": 77,
       "n_benzin": 79,
       "min_diesel": 1.98,
-      "max_diesel": 3,
+      "max_diesel": 2.69,
       "min_benzin": 1.68,
       "max_benzin": 2.34
     },
     "OW": {
-      "diesel": 2.216,
-      "benzin": 1.817,
+      "diesel": 2.213,
+      "benzin": 1.814,
       "n_diesel": 19,
       "n_benzin": 19,
       "min_diesel": 2.18,
@@ -68,28 +68,28 @@
       "max_benzin": 1.98
     },
     "NW": {
-      "diesel": 2.206,
-      "benzin": 1.8,
+      "diesel": 2.203,
+      "benzin": 1.792,
       "n_diesel": 14,
       "n_benzin": 14,
       "min_diesel": 2.13,
       "max_diesel": 2.34,
-      "min_benzin": 1.74,
-      "max_benzin": 1.97
+      "min_benzin": 1.75,
+      "max_benzin": 1.84
     },
     "GL": {
       "diesel": 2.128,
-      "benzin": 1.728,
+      "benzin": 1.726,
       "n_diesel": 29,
       "n_benzin": 29,
       "min_diesel": 2.08,
-      "max_diesel": 2.47,
+      "max_diesel": 2.35,
       "min_benzin": 1.69,
-      "max_benzin": 2.08
+      "max_benzin": 1.98
     },
     "ZG": {
-      "diesel": 2.216,
-      "benzin": 1.818,
+      "diesel": 2.213,
+      "benzin": 1.814,
       "n_diesel": 38,
       "n_benzin": 38,
       "min_diesel": 2.18,
@@ -98,8 +98,8 @@
       "max_benzin": 1.89
     },
     "FR": {
-      "diesel": 2.2,
-      "benzin": 1.794,
+      "diesel": 2.197,
+      "benzin": 1.793,
       "n_diesel": 196,
       "n_benzin": 196,
       "min_diesel": 1.89,
@@ -108,8 +108,8 @@
       "max_benzin": 2.2
     },
     "SO": {
-      "diesel": 2.204,
-      "benzin": 1.791,
+      "diesel": 2.201,
+      "benzin": 1.789,
       "n_diesel": 134,
       "n_benzin": 134,
       "min_diesel": 1.79,
@@ -118,7 +118,7 @@
       "max_benzin": 2.13
     },
     "BS": {
-      "diesel": 2.213,
+      "diesel": 2.214,
       "benzin": 1.799,
       "n_diesel": 38,
       "n_benzin": 38,
@@ -128,8 +128,8 @@
       "max_benzin": 2.05
     },
     "BL": {
-      "diesel": 2.178,
-      "benzin": 1.768,
+      "diesel": 2.179,
+      "benzin": 1.769,
       "n_diesel": 104,
       "n_benzin": 104,
       "min_diesel": 1.9,
@@ -138,18 +138,18 @@
       "max_benzin": 2.08
     },
     "SH": {
-      "diesel": 2.265,
-      "benzin": 1.833,
+      "diesel": 2.258,
+      "benzin": 1.829,
       "n_diesel": 49,
       "n_benzin": 50,
       "min_diesel": 2.09,
       "max_diesel": 2.49,
-      "min_benzin": 1.66,
-      "max_benzin": 2.14
+      "min_benzin": 1.68,
+      "max_benzin": 2.19
     },
     "AR": {
-      "diesel": 2.172,
-      "benzin": 1.76,
+      "diesel": 2.156,
+      "benzin": 1.757,
       "n_diesel": 21,
       "n_benzin": 20,
       "min_diesel": 2.09,
@@ -162,14 +162,14 @@
       "benzin": 1.791,
       "n_diesel": 11,
       "n_benzin": 11,
-      "min_diesel": 2.09,
+      "min_diesel": 2.08,
       "max_diesel": 2.39,
-      "min_benzin": 1.71,
+      "min_benzin": 1.7,
       "max_benzin": 2.12
     },
     "SG": {
-      "diesel": 2.197,
-      "benzin": 1.802,
+      "diesel": 2.192,
+      "benzin": 1.798,
       "n_diesel": 289,
       "n_benzin": 289,
       "min_diesel": 1.72,
@@ -178,8 +178,8 @@
       "max_benzin": 2.27
     },
     "GR": {
-      "diesel": 2.221,
-      "benzin": 1.875,
+      "diesel": 2.22,
+      "benzin": 1.873,
       "n_diesel": 150,
       "n_benzin": 150,
       "min_diesel": 1.53,
@@ -188,18 +188,18 @@
       "max_benzin": 2.39
     },
     "AG": {
-      "diesel": 2.192,
-      "benzin": 1.792,
-      "n_diesel": 332,
-      "n_benzin": 332,
+      "diesel": 2.188,
+      "benzin": 1.79,
+      "n_diesel": 331,
+      "n_benzin": 331,
       "min_diesel": 1.71,
       "max_diesel": 3,
       "min_benzin": 1.66,
       "max_benzin": 2.09
     },
     "TG": {
-      "diesel": 2.228,
-      "benzin": 1.817,
+      "diesel": 2.224,
+      "benzin": 1.814,
       "n_diesel": 165,
       "n_benzin": 166,
       "min_diesel": 1.91,
@@ -208,8 +208,8 @@
       "max_benzin": 2.36
     },
     "TI": {
-      "diesel": 2.119,
-      "benzin": 1.758,
+      "diesel": 2.108,
+      "benzin": 1.754,
       "n_diesel": 231,
       "n_benzin": 232,
       "min_diesel": 1.77,
@@ -218,8 +218,8 @@
       "max_benzin": 2.49
     },
     "VD": {
-      "diesel": 2.223,
-      "benzin": 1.826,
+      "diesel": 2.22,
+      "benzin": 1.822,
       "n_diesel": 317,
       "n_benzin": 318,
       "min_diesel": 2.01,
@@ -228,18 +228,18 @@
       "max_benzin": 2.5
     },
     "VS": {
-      "diesel": 2.23,
-      "benzin": 1.841,
+      "diesel": 2.228,
+      "benzin": 1.838,
       "n_diesel": 229,
       "n_benzin": 229,
       "min_diesel": 1.94,
       "max_diesel": 2.49,
-      "min_benzin": 1.72,
+      "min_benzin": 1.73,
       "max_benzin": 2.47
     },
     "NE": {
-      "diesel": 2.16,
-      "benzin": 1.764,
+      "diesel": 2.156,
+      "benzin": 1.761,
       "n_diesel": 72,
       "n_benzin": 72,
       "min_diesel": 1.84,
@@ -248,17 +248,17 @@
       "max_benzin": 2.08
     },
     "GE": {
-      "diesel": 2.247,
-      "benzin": 1.844,
+      "diesel": 2.246,
+      "benzin": 1.842,
       "n_diesel": 89,
       "n_benzin": 89,
       "min_diesel": 2.14,
       "max_diesel": 2.42,
       "min_benzin": 1.74,
-      "max_benzin": 2.19
+      "max_benzin": 2.22
     },
     "JU": {
-      "diesel": 2.123,
+      "diesel": 2.119,
       "benzin": 1.719,
       "n_diesel": 61,
       "n_benzin": 61,
